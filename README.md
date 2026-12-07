@@ -8,7 +8,7 @@ Final-year software engineering student with a sub-major in Data Analytics. Inte
 
 - Engineering Dean's List — 2025 and 2026
 - Full-stack development and quality assurance experience at HA Tech Pty Ltd
-- Ranked 9th among 700+ participants in a UTS loan-default prediction Kaggle competition (2025, self-reported)
+- Ranked 9th among 700+ participants on the UTS Data Analytics course Kaggle competition leaderboard for loan default prediction (2025)
 
 ## Featured projects
 
