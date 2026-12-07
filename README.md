@@ -19,6 +19,7 @@ I'm a final-year Bachelor of Engineering (Honours) student at the University of 
 | --- | --- |
 | Languages | Python, Java, C++, JavaScript, TypeScript, SQL |
 | Web development | React, Next.js, HTML, CSS |
+| Data analytics | pandas, NumPy, scikit-learn |
 | Backend and databases | tRPC, PostgreSQL, MySQL, Drizzle ORM |
 | Tools and platforms | Git, GitHub, Vercel, AWS (foundational) |
 | Engineering practices | Object-oriented programming, data structures and algorithms, software testing, requirements analysis |
@@ -40,6 +41,13 @@ Contributed to the development of a smart inventory management system within a c
 **Technology:** React, TypeScript, Vinext, Cloudflare Workers, D1, Drizzle ORM and OneSignal.
 
 [Project repository](https://github.com/noelnixon2005/WorkTracker) · Version 63 source code available · Standalone deployment not yet verified.
+
+## Data analytics achievement
+
+- Ranked 9th out of 700+ participants in a UTS loan-default prediction Kaggle competition (2025, self-reported placement).
+- Evaluated multiple supervised classification approaches and investigated the trade-offs between predictive performance and class imbalance.
+
+Original assessment files are not shared publicly.
 
 ## Projects and interests
 
