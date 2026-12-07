@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Noel Nixon
 
-<!--
-**noelnixon2005/noelnixon2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineering Student | Full-Stack Development | Data Analytics**
 
-Here are some ideas to get you started:
+I'm a final-year Bachelor of Engineering (Honours) student at the University of Technology Sydney (UTS), with a sub-major in Data Analytics. I enjoy building practical software, solving complex problems and developing reliable, user-focused applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- Engineering Dean's List — 2025 and 2026
+- Experience in full-stack development, software testing and quality assurance
+- Interested in software architecture, cloud technologies and data-driven applications
+- Open to software engineering internships and opportunities to collaborate on meaningful projects
+
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, Java, C++, JavaScript, TypeScript, SQL |
+| Web development | React, Next.js, HTML, CSS |
+| Backend and databases | tRPC, PostgreSQL, MySQL, Drizzle ORM |
+| Tools and platforms | Git, GitHub, Vercel, AWS (foundational) |
+| Engineering practices | Object-oriented programming, data structures and algorithms, software testing, requirements analysis |
+
+## Experience
+
+**HA Tech Pty Ltd — Full-Stack Development & Quality Assurance**  
+Contributed to the development of a smart inventory management system within a collaborative software engineering team, working across application development and testing.
+
+## Projects and interests
+
+- Full-stack web applications and practical productivity tools
+- Data analytics and visualisation
+- Software design, architecture and automated testing
+- Algorithmic problem-solving
+
+I'm currently building out this portfolio to document my independent projects and technical learning.
+
+---
+
+*Always learning. Building with purpose.*
