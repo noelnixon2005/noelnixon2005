@@ -39,7 +39,7 @@ Contributed to the development of a smart inventory management system within a c
 
 **Technology:** React, TypeScript, Vinext, Cloudflare Workers, D1, Drizzle ORM and OneSignal.
 
-[Project repository](https://github.com/noelnixon2005/WorkTracker) · Source migration in progress.
+[Project repository](https://github.com/noelnixon2005/WorkTracker) · Version 63 source code available · Standalone deployment not yet verified.
 
 ## Projects and interests
 
