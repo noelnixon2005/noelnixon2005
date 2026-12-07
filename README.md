@@ -32,7 +32,18 @@ Final-year software engineering student with a sub-major in Data Analytics. Inte
 ## Experience
 
 **HA Tech Pty Ltd — Full-Stack Development & Quality Assurance**  
-Contributed to a smart inventory management system in a collaborative software engineering team, working across development and testing.
+August–November 2025 · Five-member development team
+
+Contributed to inventory and operational features, event logging, user management, quality assurance and client handover documentation for a confidential commercial application.
+
+[**Read the SIMS professional experience case study**](case-studies/smart-inventory-management.md)
+
+## Previous projects
+
+**FlyCus — Flight Reservation and Management System**  
+July 2022–February 2023 · Python, Tkinter, MySQL
+
+Developed a desktop application supporting flight reservations, passenger check-in, immigration services and luggage-handling workflows. Original source code is no longer available; listed here as historical project experience only.
 
 ## Academic projects and attribution
 
