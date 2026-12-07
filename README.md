@@ -28,6 +28,19 @@ I'm a final-year Bachelor of Engineering (Honours) student at the University of 
 **HA Tech Pty Ltd — Full-Stack Development & Quality Assurance**  
 Contributed to the development of a smart inventory management system within a collaborative software engineering team, working across application development and testing.
 
+## Featured project — WorkTracker
+
+**WorkTracker** is a personal workforce and earnings management web application designed to simplify shift tracking across multiple employers.
+
+- Shift scheduling, calendar views and multi-employer management
+- Rolling fortnightly work-hour monitoring and configurable limits
+- Earnings estimates, pay cycles and budgeting tools
+- Notifications, data export and synchronisation features
+
+**Technology:** React, TypeScript, CSS and cloud-backed services.
+
+*Portfolio source repository and demo link to be added.*
+
 ## Projects and interests
 
 - Full-stack web applications and practical productivity tools
