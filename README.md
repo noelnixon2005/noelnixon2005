@@ -4,6 +4,8 @@
 
 I'm a final-year Bachelor of Engineering (Honours) student at the University of Technology Sydney (UTS), with a sub-major in Data Analytics. I enjoy building practical software, solving complex problems and developing reliable, user-focused applications.
 
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noel-nixon-84a6411b7/)
+
 ## About me
 
 - Engineering Dean's List — 2025 and 2026
