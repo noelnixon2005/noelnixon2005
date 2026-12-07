@@ -51,6 +51,12 @@ Original assessment files are not shared publicly.
 
 **[Loan Default Prediction — independent demonstration](https://github.com/noelnixon2005/loan-default-prediction)**: An AI-assisted, reproducible synthetic-data experiment comparing classification models, evaluating class imbalance and tuning decision thresholds. Its results are separate from the original competition achievement.
 
+## Computer vision project
+
+**[Traffic Sign Detection — independent demonstration](https://github.com/noelnixon2005/traffic-sign-detection)**: An AI-assisted educational experiment using synthetic images, OpenCV, HSV segmentation, HOG features and a linear SVM to explore detection, classification and robustness under artificial domain shift.
+
+This demo is separate from my UTS group project comparing classical and deep-learning traffic-sign detectors. My documented group contributions included report preparation, discussion refinement, teamwork coordination and overall documentation and formatting. The original group submission, shared model weights and benchmark datasets are not published here.
+
 ## Projects and interests
 
 - Full-stack web applications and practical productivity tools
