@@ -30,16 +30,16 @@ Contributed to the development of a smart inventory management system within a c
 
 ## Featured project — WorkTracker
 
-**WorkTracker** is a personal workforce and earnings management web application designed to simplify shift tracking across multiple employers.
+**[WorkTracker](https://github.com/noelnixon2005/WorkTracker)** is a personal workforce and earnings management web application designed to simplify shift tracking across multiple employers.
 
 - Shift scheduling, calendar views and multi-employer management
 - Rolling fortnightly work-hour monitoring and configurable limits
 - Earnings estimates, pay cycles and budgeting tools
 - Notifications, data export and synchronisation features
 
-**Technology:** React, TypeScript, CSS and cloud-backed services.
+**Technology:** React, TypeScript, Vinext, Cloudflare Workers, D1, Drizzle ORM and OneSignal.
 
-*Portfolio source repository and demo link to be added.*
+[Project repository](https://github.com/noelnixon2005/WorkTracker) · Source migration in progress.
 
 ## Projects and interests
 
