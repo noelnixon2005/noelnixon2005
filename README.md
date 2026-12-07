@@ -49,6 +49,8 @@ Contributed to the development of a smart inventory management system within a c
 
 Original assessment files are not shared publicly.
 
+**[Loan Default Prediction — independent demonstration](https://github.com/noelnixon2005/loan-default-prediction)**: An AI-assisted, reproducible synthetic-data experiment comparing classification models, evaluating class imbalance and tuning decision thresholds. Its results are separate from the original competition achievement.
+
 ## Projects and interests
 
 - Full-stack web applications and practical productivity tools
